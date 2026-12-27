@@ -1,0 +1,282 @@
+{
+  "factura_01.pdf": {
+    "datos": {
+      "ruc": "20590830162",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F002-00031545",
+      "fecha": "2026-02-22",
+      "moneda": "PEN",
+      "subtotal": 3530.7,
+      "igv": 635.53,
+      "total": 4166.23
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_02.pdf": {
+    "datos": {
+      "ruc": "20960308249",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F003-00070869",
+      "fecha": "2026-10-27",
+      "moneda": "PEN",
+      "subtotal": 793.9,
+      "igv": 142.9,
+      "total": 936.8
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_03.pdf": {
+    "datos": {
+      "ruc": "20518190930",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F009-00056046",
+      "fecha": "2026-04-11",
+      "moneda": "PEN",
+      "subtotal": 515.4,
+      "igv": 92.77,
+      "total": 608.17
+    },
+    "problema": null,
+    "disenio": "A"
+  },
+  "factura_04.pdf": {
+    "datos": {
+      "ruc": "20194875748",
+      "razon_social": "Imprenta La Tinta Feliz S.A.C.",
+      "numero": "F002-00015476",
+      "fecha": "2026-05-09",
+      "moneda": "USD",
+      "subtotal": 3585.3,
+      "igv": 645.35,
+      "total": 4230.65
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_05.pdf": {
+    "datos": {
+      "ruc": "20018955590",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F008-00009013",
+      "fecha": "2026-08-08",
+      "moneda": "PEN",
+      "subtotal": 1298.4,
+      "igv": 233.71,
+      "total": 1532.11
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_06.pdf": {
+    "datos": {
+      "ruc": "20746507528",
+      "razon_social": "Imprenta La Tinta Feliz S.A.C.",
+      "numero": "F002-00064710",
+      "fecha": "2026-10-27",
+      "moneda": "PEN",
+      "subtotal": 3225.5,
+      "igv": 580.59,
+      "total": 3906.09
+    },
+    "problema": "el total no cuadra",
+    "disenio": "A"
+  },
+  "factura_07.pdf": {
+    "datos": {
+      "ruc": "20671276843",
+      "razon_social": "Ferretería Doña Tuerca E.I.R.L.",
+      "numero": "F007-00072119",
+      "fecha": "2026-07-27",
+      "moneda": "PEN",
+      "subtotal": 991.2,
+      "igv": 178.42,
+      "total": 1169.62
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_08.pdf": {
+    "datos": {
+      "ruc": "20079244025",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F009-00048399",
+      "fecha": "2026-05-04",
+      "moneda": "PEN",
+      "subtotal": 999.5,
+      "igv": 179.91,
+      "total": 1179.41
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_09.pdf": {
+    "datos": {
+      "ruc": "20786666173",
+      "razon_social": "Botica Luna Verde E.I.R.L.",
+      "numero": "F007-00008159",
+      "fecha": "2026-02-01",
+      "moneda": "PEN",
+      "subtotal": 261.2,
+      "igv": 47.02,
+      "total": 308.22
+    },
+    "problema": null,
+    "disenio": "A"
+  },
+  "factura_10.pdf": {
+    "datos": {
+      "ruc": "2015901092",
+      "razon_social": "Imprenta La Tinta Feliz S.A.C.",
+      "numero": "F002-00047660",
+      "fecha": "2026-03-29",
+      "moneda": "PEN",
+      "subtotal": 148.5,
+      "igv": 26.73,
+      "total": 175.23
+    },
+    "problema": "RUC de 10 dígitos",
+    "disenio": "B"
+  },
+  "factura_11.pdf": {
+    "datos": {
+      "ruc": "20245957116",
+      "razon_social": "Transportes Pasito a Paso S.A.",
+      "numero": "F008-00062967",
+      "fecha": "2026-07-16",
+      "moneda": "USD",
+      "subtotal": 198.0,
+      "igv": 35.64,
+      "total": 233.64
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_12.pdf": {
+    "datos": {
+      "ruc": "20728038529",
+      "razon_social": "Botica Luna Verde E.I.R.L.",
+      "numero": "F009-00003545",
+      "fecha": "2026-05-20",
+      "moneda": "PEN",
+      "subtotal": 740.1,
+      "igv": 133.22,
+      "total": 873.32
+    },
+    "problema": null,
+    "disenio": "A"
+  },
+  "factura_13.pdf": {
+    "datos": {
+      "ruc": "20852538882",
+      "razon_social": "Café Neblina S.A.C.",
+      "numero": "F004-00080378",
+      "fecha": "2026-05-18",
+      "moneda": "PEN",
+      "subtotal": 330.4,
+      "igv": 59.47,
+      "total": 389.87
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_14.pdf": {
+    "datos": {
+      "ruc": "20500474396",
+      "razon_social": "Café Neblina S.A.C.",
+      "numero": "F008-00094782",
+      "fecha": "2026-09-14",
+      "moneda": "PEN",
+      "subtotal": 1008.3,
+      "igv": 181.49,
+      "total": 1189.79
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_15.pdf": {
+    "datos": {
+      "ruc": "20379907514",
+      "razon_social": "Botica Luna Verde E.I.R.L.",
+      "numero": "F002-00050927",
+      "fecha": "2031-03-15",
+      "moneda": "PEN",
+      "subtotal": 357.0,
+      "igv": 64.26,
+      "total": 421.26
+    },
+    "problema": "fecha futura",
+    "disenio": "A"
+  },
+  "factura_16.pdf": {
+    "datos": {
+      "ruc": "20122202978",
+      "razon_social": "Botica Luna Verde E.I.R.L.",
+      "numero": "F003-00080161",
+      "fecha": "2026-07-29",
+      "moneda": "USD",
+      "subtotal": 3848.9,
+      "igv": 692.8,
+      "total": 4541.7
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_17.pdf": {
+    "datos": {
+      "ruc": "20826330432",
+      "razon_social": "Café Neblina S.A.C.",
+      "numero": "F009-00031528",
+      "fecha": "2026-02-26",
+      "moneda": "PEN",
+      "subtotal": 317.9,
+      "igv": 57.22,
+      "total": 375.12
+    },
+    "problema": null,
+    "disenio": "C"
+  },
+  "factura_18.pdf": {
+    "datos": {
+      "ruc": "20798682824",
+      "razon_social": "Imprenta La Tinta Feliz S.A.C.",
+      "numero": "F009-00002452",
+      "fecha": "2026-07-05",
+      "moneda": "USD",
+      "subtotal": 3840.0,
+      "igv": 691.2,
+      "total": 4531.2
+    },
+    "problema": null,
+    "disenio": "A"
+  },
+  "factura_19.pdf": {
+    "datos": {
+      "ruc": "20227918057",
+      "razon_social": "Botica Luna Verde E.I.R.L.",
+      "numero": "F009-00069564",
+      "fecha": "2026-03-22",
+      "moneda": "USD",
+      "subtotal": 407.0,
+      "igv": 73.26,
+      "total": 480.26
+    },
+    "problema": null,
+    "disenio": "B"
+  },
+  "factura_20.pdf": {
+    "datos": {
+      "ruc": "20340187808",
+      "razon_social": "Papelería El Trazo S.A.C.",
+      "numero": "F008-00042679",
+      "fecha": "2026-05-12",
+      "moneda": "PEN",
+      "subtotal": 2.4,
+      "igv": 0.43,
+      "total": 2.83
+    },
+    "problema": null,
+    "disenio": "C"
+  }
+}
